@@ -1,0 +1,5 @@
+interface:
+  display_name: "OpenClaw Session Titles"
+  short_description: "Repair and verify Control UI session titles"
+  default_prompt: "Use $openclaw-control-ui-session-titles to improve and verify OpenClaw Control UI session history titles."
+
